@@ -1,1 +1,7 @@
-{"versionCode":1,"versionName":"0.1.0","apkUrl":null,"sha256":null,"published":false}
+{
+  "versionCode": 6,
+  "versionName": "0.1.5",
+  "apkUrl": "https://github.com/mickmeck/machseinfach-updates/releases/download/v0.1.5/MachsEinfach-0.1.5.apk",
+  "sha256": "e96435adc75f2057cc55363d0056207ff484cdf03426afb4594160f7c1efb7f9",
+  "published": true
+}
